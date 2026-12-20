@@ -1,0 +1,19 @@
+{
+    "name": "RPGFramework.Housing.Runtime",
+    "rootNamespace": "RPGFramework.Housing",
+    "references": [
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Inventory.Runtime",
+        "RPGFramework.Events.Runtime",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

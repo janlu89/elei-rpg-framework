@@ -1,0 +1,18 @@
+{
+    "name": "RPGFramework.StatusEffects.Runtime",
+    "rootNamespace": "RPGFramework.StatusEffects",
+    "references": [
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Events.Runtime",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

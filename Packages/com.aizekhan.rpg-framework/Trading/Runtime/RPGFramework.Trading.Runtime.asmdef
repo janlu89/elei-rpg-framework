@@ -1,0 +1,17 @@
+{
+    "name": "RPGFramework.Trading.Runtime",
+    "rootNamespace": "RPGFramework.Trading",
+    "references": [
+        "RPGFramework.Events.Runtime",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

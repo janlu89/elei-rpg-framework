@@ -1,0 +1,30 @@
+{
+    "name": "RPGFramework.Timers.Tests",
+    "rootNamespace": "RPGFramework.Timers.Tests",
+    "references": [
+        "RPGFramework.Timers.Runtime",
+        "RPGFramework.Timers.Unity",
+        "RPGFramework.Logging.Runtime",
+        "UniTask",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Events.Runtime",
+        "RPGFramework.Systems.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,36 @@
+{
+    "name": "RPGFramework.FogOfWar.Tests",
+    "rootNamespace": "RPGFramework.FogOfWar.Tests",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "RPGFramework.FogOfWar.Runtime",
+        "RPGFramework.FogOfWar.Unity",
+        "RPGFramework.Bootstrap.Runtime",
+        "RPGFramework.Core.Runtime",
+        "RPGFramework.DI.Runtime",
+        "RPGFramework.Events.Runtime",
+        "RPGFramework.Logging.Runtime",
+        "RPGFramework.Persistence.Runtime",
+        "RPGFramework.Systems.Runtime",
+        "UniTask",
+        "RPGFramework.Dice.Runtime",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Timers.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,47 @@
+{
+    "name": "RPGFramework.Bootstrap.Tests",
+    "rootNamespace": "RPGFramework.Bootstrap.Tests",
+    "references": [
+        "RPGFramework.Bootstrap.Runtime",
+        "RPGFramework.Core.Runtime",
+        "RPGFramework.DI.Runtime",
+        "RPGFramework.Logging.Runtime",
+        "RPGFramework.Events.Runtime",
+        "RPGFramework.Systems.Runtime",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Timers.Runtime",
+        "RPGFramework.Bootstrap.Gameplay",
+        "RPGFramework.Abilities.Runtime",
+        "RPGFramework.StatusEffects.Runtime",
+        "RPGFramework.Stats.Runtime",
+        "RPGFramework.Serialization.Runtime",
+        "RPGFramework.Trading.Runtime",
+        "RPGFramework.Interaction.Runtime",
+        "UniTask",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "RPGFramework.Combat.Runtime",
+        "RPGFramework.Dice.Runtime",
+        "RPGFramework.Integration.CombatQuests.Runtime",
+        "RPGFramework.Integration.StatusEffectsStats.Runtime",
+        "RPGFramework.Items.Runtime",
+        "RPGFramework.Loot.Runtime",
+        "RPGFramework.Progression.Runtime",
+        "RPGFramework.Quests.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

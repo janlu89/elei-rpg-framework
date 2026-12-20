@@ -1,0 +1,17 @@
+{
+    "name": "RPGFramework.Loot.Runtime",
+    "rootNamespace": "RPGFramework.Loot",
+    "references": [
+        "RPGFramework.Events.Runtime",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

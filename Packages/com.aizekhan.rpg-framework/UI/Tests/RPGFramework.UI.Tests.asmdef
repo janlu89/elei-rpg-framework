@@ -1,0 +1,42 @@
+{
+    "name": "RPGFramework.UI.Tests",
+    "rootNamespace": "RPGFramework.UI.Tests",
+    "references": [
+        "RPGFramework.UI.Runtime",
+        "RPGFramework.UI.TestSupport",
+        "RPGFramework.UINavigation.Runtime",
+        "RPGFramework.UINavigation.Unity",
+        "RPGFramework.Items.Runtime",
+        "RPGFramework.Stats.Runtime",
+        "RPGFramework.ECS.Runtime",
+        "RPGFramework.Serialization.Runtime",
+        "RPGFramework.Events.Runtime",
+        "RPGFramework.Logging.Runtime",
+        "UniTask",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "RPGFramework.AssetManagement.Runtime",
+        "RPGFramework.Characters.Runtime",
+        "RPGFramework.Core.Runtime",
+        "RPGFramework.DI.Runtime",
+        "RPGFramework.Inventory.Runtime",
+        "RPGFramework.Loot.Runtime",
+        "RPGFramework.Quests.Runtime",
+        "RPGFramework.Scenes.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

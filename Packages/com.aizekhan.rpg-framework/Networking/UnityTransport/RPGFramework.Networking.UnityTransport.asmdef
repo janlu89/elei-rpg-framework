@@ -1,0 +1,19 @@
+{
+    "name": "RPGFramework.Networking.UnityTransport",
+    "rootNamespace": "RPGFramework.Networking.UnityTransport",
+    "references": [
+        "RPGFramework.Networking.Runtime",
+        "Unity.Networking.Transport",
+        "Unity.Collections",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
